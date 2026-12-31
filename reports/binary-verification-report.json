@@ -1,0 +1,206 @@
+{
+  "verifiedAt": "2026-12-31",
+  "nodeVersion": "v22.23.5",
+  "fixturesChecked": 6,
+  "passed": 6,
+  "failed": 0,
+  "results": [
+    {
+      "inputFile": "fixtures/inputs/01-jpeg-exif-ii-72-jfif-72.jpg",
+      "outputFile": "fixtures/outputs/01-jpeg-exif-ii-72-jfif-72-300dpi.jpg",
+      "format": "JPEG",
+      "pixels": "256x256",
+      "before": {
+        "exif": {
+          "endian": "II",
+          "unit": "inch",
+          "xDpi": 72,
+          "yDpi": 72
+        },
+        "jfif": {
+          "units": 1,
+          "xDpi": 72,
+          "yDpi": 72
+        }
+      },
+      "after": {
+        "exif": {
+          "endian": "II",
+          "unit": "inch",
+          "xDpi": 300,
+          "yDpi": 300
+        },
+        "jfif": {
+          "units": 1,
+          "xDpi": 300,
+          "yDpi": 300
+        }
+      },
+      "payloadKind": "JPEG SOS scan bytes",
+      "payloadSha256Before": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
+      "payloadSha256After": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
+      "payloadIdentical": true,
+      "status": "PASS"
+    },
+    {
+      "inputFile": "fixtures/inputs/02-jpeg-exif-mm-72-jfif-96-conflict.jpg",
+      "outputFile": "fixtures/outputs/02-jpeg-exif-mm-72-jfif-96-conflict-300dpi.jpg",
+      "format": "JPEG",
+      "pixels": "256x256",
+      "before": {
+        "exif": {
+          "endian": "MM",
+          "unit": "inch",
+          "xDpi": 72,
+          "yDpi": 72
+        },
+        "jfif": {
+          "units": 1,
+          "xDpi": 96,
+          "yDpi": 96
+        }
+      },
+      "after": {
+        "exif": {
+          "endian": "MM",
+          "unit": "inch",
+          "xDpi": 300,
+          "yDpi": 300
+        },
+        "jfif": {
+          "units": 1,
+          "xDpi": 300,
+          "yDpi": 300
+        }
+      },
+      "payloadKind": "JPEG SOS scan bytes",
+      "payloadSha256Before": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
+      "payloadSha256After": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
+      "payloadIdentical": true,
+      "status": "PASS"
+    },
+    {
+      "inputFile": "fixtures/inputs/03-jpeg-exif-cm-72.jpg",
+      "outputFile": "fixtures/outputs/03-jpeg-exif-cm-72-300dpi.jpg",
+      "format": "JPEG",
+      "pixels": "256x256",
+      "before": {
+        "exif": {
+          "endian": "II",
+          "unit": "cm",
+          "xDpi": 71,
+          "yDpi": 71
+        },
+        "jfif": {
+          "units": 1,
+          "xDpi": 72,
+          "yDpi": 72
+        }
+      },
+      "after": {
+        "exif": {
+          "endian": "II",
+          "unit": "inch",
+          "xDpi": 300,
+          "yDpi": 300
+        },
+        "jfif": {
+          "units": 1,
+          "xDpi": 300,
+          "yDpi": 300
+        }
+      },
+      "payloadKind": "JPEG SOS scan bytes",
+      "payloadSha256Before": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
+      "payloadSha256After": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
+      "payloadIdentical": true,
+      "status": "PASS"
+    },
+    {
+      "inputFile": "fixtures/inputs/04-png-stripped-no-phys.png",
+      "outputFile": "fixtures/outputs/04-png-stripped-no-phys-300dpi.png",
+      "format": "PNG",
+      "pixels": "256x256",
+      "before": {
+        "phys": null
+      },
+      "after": {
+        "phys": {
+          "ppmX": 11811,
+          "ppmY": 11811,
+          "unit": "meter",
+          "rawDpiX": 299.9994,
+          "roundedDpiX": 300,
+          "crcValid": true
+        }
+      },
+      "payloadKind": "PNG IDAT chunks",
+      "payloadSha256Before": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
+      "payloadSha256After": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
+      "payloadIdentical": true,
+      "status": "PASS"
+    },
+    {
+      "inputFile": "fixtures/inputs/05-png-72dpi.png",
+      "outputFile": "fixtures/outputs/05-png-72dpi-300dpi.png",
+      "format": "PNG",
+      "pixels": "256x256",
+      "before": {
+        "phys": {
+          "ppmX": 2835,
+          "ppmY": 2835,
+          "unit": "meter",
+          "rawDpiX": 72.009,
+          "roundedDpiX": 72,
+          "crcValid": true
+        }
+      },
+      "after": {
+        "phys": {
+          "ppmX": 11811,
+          "ppmY": 11811,
+          "unit": "meter",
+          "rawDpiX": 299.9994,
+          "roundedDpiX": 300,
+          "crcValid": true
+        }
+      },
+      "payloadKind": "PNG IDAT chunks",
+      "payloadSha256Before": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
+      "payloadSha256After": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
+      "payloadIdentical": true,
+      "status": "PASS"
+    },
+    {
+      "inputFile": "fixtures/inputs/06-png-150dpi-spoonflower.png",
+      "outputFile": "fixtures/outputs/06-png-150dpi-spoonflower-300dpi.png",
+      "format": "PNG",
+      "pixels": "256x256",
+      "before": {
+        "phys": {
+          "ppmX": 5906,
+          "ppmY": 5906,
+          "unit": "meter",
+          "rawDpiX": 150.0124,
+          "roundedDpiX": 150,
+          "crcValid": true
+        }
+      },
+      "after": {
+        "phys": {
+          "ppmX": 11811,
+          "ppmY": 11811,
+          "unit": "meter",
+          "rawDpiX": 299.9994,
+          "roundedDpiX": 300,
+          "crcValid": true
+        }
+      },
+      "payloadKind": "PNG IDAT chunks",
+      "payloadSha256Before": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
+      "payloadSha256After": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
+      "payloadIdentical": true,
+      "status": "PASS"
+    }
+  ]
+}

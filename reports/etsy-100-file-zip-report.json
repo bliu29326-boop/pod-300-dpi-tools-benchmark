@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-12-31",
+  "engine": "HueTray zip-bundler (STORE mode, zero re-compression)",
+  "etsySafeLimitBytes": 18800000,
+  "etsyOfficialPerFileCapBytes": 20000000,
+  "etsyOfficialListingSlotsCap": 5,
+  "singleZipRamGuardBytes": 240000000,
+  "inputFiles": 100,
+  "totalInputBytes": 64000000,
+  "etsyMode": {
+    "volumeCount": 4,
+    "etsyFiveSlotStatusForThisBatch": "4 / 5 slots (batches exceeding ~94 MB lossless produce >5 parts and trigger an upfront 5-slot warning)",
+    "maxVolumeBytes": 18563386,
+    "extractedFiles": 100,
+    "sha256Mismatches": 0,
+    "elapsedMs": 421,
+    "volumes": [
+      {
+        "filename": "huetray-300dpi-etsy-part01.zip",
+        "files": 29,
+        "bytes": 18563386
+      },
+      {
+        "filename": "huetray-300dpi-etsy-part02.zip",
+        "files": 29,
+        "bytes": 18563386
+      },
+      {
+        "filename": "huetray-300dpi-etsy-part03.zip",
+        "files": 29,
+        "bytes": 18563386
+      },
+      {
+        "filename": "huetray-300dpi-etsy-part04.zip",
+        "files": 13,
+        "bytes": 8321530
+      }
+    ]
+  },
+  "singleZipMode": {
+    "plannedVolumes": 1,
+    "note": "Packs <=240 MB batches into 1 flat ZIP for Creative Fabrica, Gumroad Free (250 MB), Printify, Printful, and Shopify; auto-splits at 240 MB only above that threshold for browser RAM safety."
+  }
+}
