@@ -1,9 +1,13 @@
 {
   "verifiedAt": "2026-12-31",
-  "nodeVersion": "v22.23.5",
+  "environment": {
+    "nodeVersion": "v22.23.5",
+    "platform": "darwin-arm64"
+  },
   "fixturesChecked": 6,
   "passed": 6,
   "failed": 0,
+  "negativeBoundsTestsPassed": true,
   "results": [
     {
       "inputFile": "fixtures/inputs/01-jpeg-exif-ii-72-jfif-72.jpg",
@@ -36,6 +40,7 @@
           "yDpi": 300
         }
       },
+      "nonTargetChunksPreserved": true,
       "payloadKind": "JPEG SOS scan bytes",
       "payloadSha256Before": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
       "payloadSha256After": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
@@ -73,6 +78,7 @@
           "yDpi": 300
         }
       },
+      "nonTargetChunksPreserved": true,
       "payloadKind": "JPEG SOS scan bytes",
       "payloadSha256Before": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
       "payloadSha256After": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
@@ -110,6 +116,7 @@
           "yDpi": 300
         }
       },
+      "nonTargetChunksPreserved": true,
       "payloadKind": "JPEG SOS scan bytes",
       "payloadSha256Before": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
       "payloadSha256After": "8bdbb59f33f49ae638efe8c57de9d1fa25012f01732796b24d55e04e6a5de287",
@@ -134,6 +141,8 @@
           "crcValid": true
         }
       },
+      "allPngChunksCrcValid": true,
+      "nonTargetChunksPreserved": true,
       "payloadKind": "PNG IDAT chunks",
       "payloadSha256Before": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
       "payloadSha256After": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
@@ -165,6 +174,8 @@
           "crcValid": true
         }
       },
+      "allPngChunksCrcValid": true,
+      "nonTargetChunksPreserved": true,
       "payloadKind": "PNG IDAT chunks",
       "payloadSha256Before": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
       "payloadSha256After": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
@@ -196,6 +207,8 @@
           "crcValid": true
         }
       },
+      "allPngChunksCrcValid": true,
+      "nonTargetChunksPreserved": true,
       "payloadKind": "PNG IDAT chunks",
       "payloadSha256Before": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
       "payloadSha256After": "5e745ab817d2456123edea4ba43810a16386dafdb81eb86e5871a41c91cf5b5a",
